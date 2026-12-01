@@ -162,4 +162,4 @@ The pipeline validates inputs (file existence, column presence, sample ID matchi
 ## Author
 
 **Petros Kogios** — MSc Bioinformatics, University of Crete  
-[github.com/Lakog9](https://github.com/Lakog9)
+[github.com/pkogios](https://github.com/pkogios)

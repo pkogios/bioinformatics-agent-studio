@@ -170,4 +170,4 @@ the design, and the turnaround required.
 ---
 
 *Bioinformatics Agent Studio — Petros Kogios, MSc Bioinformatics, University of Crete.*
-*Repository and live demonstration reports: github.com/Lakog9/bioinformatics-agent-studio*
+*Repository and live demonstration reports: github.com/pkogios/bioinformatics-agent-studio*
